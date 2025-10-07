@@ -1,0 +1,30 @@
+{
+  "name": "api-pipeline",
+  "version": "2.0.0",
+  "description": "API REST simple (posts y users) refactorizada por capas",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "cross-env NODE_ENV=test DB_PATH=./db/test-db.json jest --runInBand",
+    "test:unit": "cross-env NODE_ENV=test DB_PATH=./db/test-db.json jest --runInBand tests/unit",
+    "test:integration": "cross-env NODE_ENV=test DB_PATH=./db/test-db.json jest --runInBand tests/integration",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "eslint": "^9.37.0",
+    "globals": "^16.4.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^7.0.0"
+  }
+}

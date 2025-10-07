@@ -1,0 +1,42 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Leidy Arboleda Sanchez",
+      "email": "leidy.arboledasa@amigo.edu.co",
+      "password": "secret"
+    },
+    {
+      "id": 2,
+      "name": "Carolina Palacio Gutierrez",
+      "email": "carolina.palaciout@amigo.edu.co",
+      "password": "secret"
+    },
+    {
+      "id": 3,
+      "name": "Miguel Isaza Fajardo",
+      "email": "miguel.isazafa@amigo.edu.co",
+      "password": "secret"
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Comentario 01",
+      "content": "Hola, soy estudiante de desarollo de software"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "title": "Comentario 02",
+      "content": "Hola, soy desarollador full stack"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "title": "Comentario 03",
+      "content": "Hola, soy arquitecto de software"
+    }
+  ]
+}
