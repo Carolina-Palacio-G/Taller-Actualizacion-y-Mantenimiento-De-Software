@@ -1,0 +1,25 @@
+{
+  "notifications": [
+    {
+      "id": 1,
+      "to": "user@mail.com",
+      "subject": "Hola",
+      "message": "Prueba",
+      "at": "2025-10-07T22:07:32.597Z"
+    },
+    {
+      "id": 2,
+      "to": "user@mail.com",
+      "subject": "Hola",
+      "message": "Prueba",
+      "at": "2025-10-07T23:57:12.078Z"
+    },
+    {
+      "id": 3,
+      "to": "user@mail.com",
+      "subject": "Hola",
+      "message": "Prueba",
+      "at": "2025-10-08T00:55:25.689Z"
+    }
+  ]
+}
